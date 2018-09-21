@@ -4,6 +4,11 @@
 
 change version number in yabgp/__init__.py, git add/commit/push
 
+```python
+version_info = (0, 8, 0)
+version = '.'.join(map(str, version_info))
+```
+
 ## 2. Create release on GitHub Page
 
 https://github.com/smartbgp/yabgp/releases
