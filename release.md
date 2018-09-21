@@ -5,7 +5,7 @@
 change version number in yabgp/__init__.py, git add/commit/push
 
 ```python
-version_info = (0, 8, 0)
+version_info = (a, b, c)
 version = '.'.join(map(str, version_info))
 ```
 
@@ -18,4 +18,4 @@ https://github.com/smartbgp/yabgp/releases
 1. go to the latest master branch
 2. run python setup.py sdist
 3. pip install twine
-4. twine upload dist/yabgp-x.x.x.tar.gz 
+4. twine upload dist/yabgp-a.b.c.tar.gz 
